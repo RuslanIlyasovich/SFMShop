@@ -1,6 +1,6 @@
 from psycopg2 import Error
 
-from database import connection as db
+from src.database import connection as db
 
 
 def main(conn) -> None:
